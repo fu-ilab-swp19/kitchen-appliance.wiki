@@ -1,1 +1,1 @@
-![Schaubild](https://ibb.co/6XvxfFX)
+![Schaubild](https://imgur.com/ISF2hrO)
