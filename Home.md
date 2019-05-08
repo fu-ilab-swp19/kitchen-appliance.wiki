@@ -1,1 +1,1 @@
-Welcome to the kitchen-appliance wiki!
+![Schaubild](https://github.com/fu-ilab-swp19/kitchen-appliance/blob/master/wiki/schaubild.PNG)
