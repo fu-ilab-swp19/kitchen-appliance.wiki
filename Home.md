@@ -5,7 +5,7 @@ Stove, Fridge, Water Boiler
 
 ## Sensors & Simulator
 As long as we dont have real data we will use the artifical data created by a simulator to test our infrastructure.
-The simulator is written in Phyton.
+The simulator is written in Python.
 
 ## Backend
 The backend is written in Java. 
