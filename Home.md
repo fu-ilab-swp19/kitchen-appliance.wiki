@@ -15,6 +15,6 @@ TODO:
 * Backend needs a static IP for connection
 
 ## Frontend
-The frontend is HTML/Javascript based. We use: JQuery, Bootstrap, ChartJs, AJAX.
+The frontend is HTML/Javascript based. We use: JQuery, Bootstrap, ChartJs, NodeJS.
 
 
